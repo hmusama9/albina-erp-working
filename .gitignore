@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+.next/
+out/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Database
+*.db
+*.db-journal
+
+# Uploads
+uploads/
+
+# Prisma
+backend/src/prisma/migrations/
+
+# Docker
+.docker/
+
+# SSL certificates
+ssl/
+
+# Backup files
+*.bak
+*.backup
+
+# Temporary files
+tmp/
+temp/
